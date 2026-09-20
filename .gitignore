@@ -1,0 +1,9 @@
+# 语音文件，暂不推送
+voice/
+
+# 密钥与本地环境配置
+.env
+__pycache__/
+
+# Playwright 会话日志
+.playwright-mcp/
