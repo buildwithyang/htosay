@@ -170,3 +170,156 @@ Key point:
 Example:
 
 > I’m busy with a few things. I’ll be considering a few options.
+
+## 2026-10-05 - `by ensuring` and subject-verb agreement
+
+Original question:
+
+> g:I think we can resolve this problem with ensuring the directory /data/redis exist.
+
+Key point:
+
+- Use `by + -ing` to explain how to achieve a result: `by ensuring`, rather than `with ensuring`.
+- `The directory` is singular, so use `exists` in the present simple.
+- `Ensure that` introduces the condition that must be true. `That` is optional here.
+
+Examples:
+
+> I think we can resolve this problem by ensuring that the directory `/data/redis` exists.
+
+> We can prevent this error by checking that the file exists.
+
+## 2026-10-05 - Verb `-s` versus noun plural `-s`
+
+Original question:
+
+> 为什么是 exists 这个目录是单数. 这里的 exists 是名词的意思吗?
+
+Key point:
+
+- `Exists` is a verb meaning "存在", not a noun. The related noun is `existence`.
+- In the present simple, an affirmative verb normally takes `-s` or `-es` when its subject is third-person singular.
+- Noun plural `-s` and verb third-person singular `-s` have different functions: `directories` is a plural noun, while `exists` is a singular-subject verb form.
+- In `ensuring that the directory exists`, the subject of `exists` is `the directory`, not `we`.
+
+Examples:
+
+> The directory exists. / It exists.
+
+> The directories exist. / They exist.
+
+> I exist. / You exist. / We exist.
+
+## 2026-11-05 - Present perfect and `the US`
+
+Original question:
+
+> g: Our team in US are still working on this issue and haven't resolve it so far.
+
+Key point:
+
+- Say `in the US`.
+- After `haven't`, use the past participle: `haven't resolved`.
+- In British English, a collective noun such as `team` can take a singular or plural verb; keep the choice consistent.
+
+Example:
+
+> Our team in the US is still working on this issue and hasn't resolved it yet.
+
+Follow-up: `so far` is also correct with the present perfect in a negative sentence. `Yet` is often more natural when the issue is expected to be resolved; `so far` emphasises the period up to now.
+
+> Our team hasn't resolved the issue so far.
+
+## 2026-11-10 - `represent` for a parameter's meaning
+
+Original question:
+
+> 这里的 records 有点生硬. 能改成 represent 吗?
+
+Key point:
+
+- `Represent` describes what a value means; `record` emphasises storing or recording information.
+- Use `represents` with the singular subject `this parameter`.
+
+Example:
+
+> This parameter represents the time elapsed since the device was switched on.
+
+## 2026-12-03 - `it says` for written information
+
+Original question:
+
+> 这里的 why does it say 里的 it 指的是啥?
+
+Key point:
+
+- `It` can refer to a report, log, message, or other source identified by the context. `It says` means the source states or shows something.
+- Name the source when the context does not make it clear.
+
+Example:
+
+> Why does the report say the Wi-Fi module didn't reboot?
+
+## 2026-12-03 - `a click ... takes you` in interface navigation
+
+Original question:
+
+> Where should a click on an interface node in the mwan3 diagram take you? 这个句子怎么理解呢?
+
+Key point:
+
+- `A click ... takes you to ...` describes where an interface navigates after a click.
+- The subject is `a click on an interface node in the mwan3 diagram`; `where` asks for the destination.
+
+Example:
+
+> Clicking the node should take you to the interface details page.
+
+## 2026-12-03 - `not only ... but also ...`
+
+Original question:
+
+> g: Interfaces not just include sim0-sim2 and wifi_sta also include anyother interfaces.
+
+Key point:
+
+- Use `include not only ... but also ...` to connect two included groups.
+- Write `other` as a separate word; `other interfaces` means additional interfaces.
+
+Example:
+
+> The interfaces include not only sim0 to sim2 and wifi_sta, but also other interfaces.
+
+## 2026-12-07 - `continue doing` and `continue to do`
+
+Original question:
+
+> 能用 continue 吗?
+
+Key point:
+
+- Both `continue using it` and `continue to use it` mean to carry on using it.
+- `Keep using it` is a common conversational alternative.
+
+Examples:
+
+> Can I continue using it?
+>
+> Can I continue to use it?
+
+## 2026-12-08 - `deliberately` and `on purpose`
+
+Original question:
+
+> 英式英语里 故意是用 deliberately 吗？
+
+Key point:
+
+- `Deliberately` and `on purpose` both describe an intentional action.
+- `On purpose` is common in everyday conversation.
+
+Examples:
+
+> I deliberately kept the phone offline so I could test it.
+>
+> I kept the phone offline on purpose so I could test it.
